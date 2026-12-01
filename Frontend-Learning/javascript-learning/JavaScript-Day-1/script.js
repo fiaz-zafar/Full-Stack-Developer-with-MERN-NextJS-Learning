@@ -32,15 +32,15 @@ console.log("Hello" + " World")
 // You can put things in the box, take them out, or replace them
 
 //Creating a variable and assigning a value
-let age =25 ;
-let name = "fiaz";
+let AGE =25 ;
+let Username = "fiaz";
 let studentname = "fiaz";
-let isStudent = true;
+let isStudent1 = true;
 
-console.log(age);
-console.log(name); //Deprecated means something is outdated or no longer recommended for use.
+console.log(AGE);
+console.log(Username); //Deprecated means something is outdated or no longer recommended for use.
 console.log(studentname);
-console.log(isStudent);
+console.log(isStudent1);
 
 // In programming, a deprecated variable, function, or feature:
 // - Still exists and may continue to work.
@@ -67,15 +67,15 @@ console.log(userName);
 // Think of it as an old road that is still open but has a better alternative.
 
 // You can also declare without assigning (value will be undefined)
-let score;
-console.log(score); // Output: undefined
+let Sscore;
+console.log(Sscore); // Output: undefined
 //Null is a special value that represents the intentional absence of any object value. It is often used to indicate that a variable should have no value or that an object reference is empty. In contrast, undefined means that a variable has been declared but has not yet been assigned a value.
 
 let footballScore = null;
 console.log(footballScore); // Output: null
 // Later assign a value
-score = 95;
-console.log(score); // Output: 95
+sccore = 95;
+console.log(sccore); // Output: 95
 
 // Assignment Operator (=)
 // The = symbol is used to assign a value to a variable. It's NOT the same as mathematical equality.
@@ -97,8 +97,8 @@ let isStudentt = true;
 let scoree;
 console.log(scoree); // Output: undefined
 //Later assign a value
-score = 95;
-console.log(score); // Output: 95
+scoore = 95;
+console.log(scoore); // Output: 95
 
 let Aage= 23 //it is not important to use semicolon at the end of the statement in javascript but it is a good practice to use it
 let price =12.22 //Decimal numbers are also valid in JavaScript
@@ -495,8 +495,10 @@ console.log(c);//12
 //Quick Reference Card
 
 // Variables
-let age = 23;
+let age1 = 23;
 const PI = 3.14;
+console.log(age1);
+console.log(PI);
 // Data Types
 typeof 42 // "number"
 typeof "hello" // "string"
@@ -505,7 +507,7 @@ typeof undefined // "undefined"
 typeof null // "object" (quirk)
 // Arithmetic
 10 + 5 // 15
-10 -- 5 // 5
+10 - 5 // 5
 10 * 5 // 50
 10 / 5 // 2
 10 % 3 // 1

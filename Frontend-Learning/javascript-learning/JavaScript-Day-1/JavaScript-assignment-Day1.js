@@ -1,10 +1,3 @@
-// Instructions
-// Complete all the problems below
-// Write your code in a JavaScript file or directly in the browser console
-// Test your solutions to verify they work correctly
-// Show all your work and include comments explaining your logic
-// Submit your completed assignment by the deadline
-
 // Part A: Variable Declaration and Data Types (20 points)
 
 // Problem 1:
@@ -102,9 +95,9 @@ a+b
 '53'
 typeof (a+b)
 'string'
-result = a+b;
+let result = a+b;
 '53'
-typeof result
+console.log(typeof result);
 'string'
 // The output will be '53' and the type will be 'string' because when you use the + operator with a string and a number, JavaScript converts the number to a string and concatenates them.
 //Concatenation means joining separate elements, items, or data strings end-to-end into a single, continuous series or chain
@@ -122,4 +115,37 @@ typeof result
 // Remainder (using modulo)
 
 // Log all five results with descriptive labels.
+
+const num1=45;
+const num2=12;
+const sum= num1 + num2;
+const difference = num1 - num2;
+const product = num1 * num2;
+const quotient = num1 / num2;
+const remainder = num1 % num2;
+console.log(`sum ${sum}`);
+console.log(`difference ${difference}`);
+console.log(`product${product}`);
+console.log(`quotient ${quotient}`);
+console.log(`remainder${remainder}`)
+// // o/p =sum 57
+// JavaScript-assignment-Day1.js:127 difference 33
+// JavaScript-assignment-Day1.js:128 product540
+// JavaScript-assignment-Day1.js:129 quotient 3.75
+// JavaScript-assignment-Day1.js:130 remainder9
+
+//problem 7 : temperature converter
+const celsius = 25
+const fahrenheit = ( celsius * 9/5)+32;
+console.log(`25C is equal to ${fahrenheit}F`);
+
+//PROBLEM 8 : circle calculations
+const circle = 7;
+const circumference = 2* Math.PI * circle
+const area = Math.PI * circle**2
+console.log(area)//o/p : 153.9...
+let i =0
+while(i<3){
+    i++
+}console.log(i)//3
 
