@@ -1,189 +1,189 @@
-//Identifier Rules
-//An identifier is a unique name assigned to variables, functions, or objects in JavaScript. Understanding therules for valid identifiers is crucial for writing error-free code.
-//Think of identifiers as labels or names you give to different parts of your code. Just like how you have a name, every variable, function, or object in your code needs a unique identifier.
+// //Identifier Rules
+// //An identifier is a unique name assigned to variables, functions, or objects in JavaScript. Understanding therules for valid identifiers is crucial for writing error-free code.
+// //Think of identifiers as labels or names you give to different parts of your code. Just like how you have a name, every variable, function, or object in your code needs a unique identifier.
 
-//The Five essential rules for valid identifiers in JavaScript are:
+// //The Five essential rules for valid identifiers in JavaScript are:
 
-//1. An identifier must start with a letter (a-z or A-Z), an underscore (_), or a dollar sign ($). It cannot start with a number.
+// //1. An identifier must start with a letter (a-z or A-Z), an underscore (_), or a dollar sign ($). It cannot start with a number.
 
-let 123name; //  Cannot start with digit (invalid identifier)
-let 9lives; //  Cannot start with digit (invalid identifier)
-let _private; //  Starts with underscore (valid identifier)
-let $price; //  Starts with dollar sign (valid identifier)
+// let 123name; //  Cannot start with digit (invalid identifier)
+// let 9lives; //  Cannot start with digit (invalid identifier)
+// let _private; //  Starts with underscore (valid identifier)
+// let $price; //  Starts with dollar sign (valid identifier)
 
-//2. After the first character, an identifier can contain letters, digits (0-9), underscores (_), or dollar signs ($).
+// //2. After the first character, an identifier can contain letters, digits (0-9), underscores (_), or dollar signs ($).
 
-//3. Identifiers are case-sensitive, meaning that uppercase and lowercase letters are treated as different characters. For example, myVariable and myvariable are considered distinct identifiers.
+// //3. Identifiers are case-sensitive, meaning that uppercase and lowercase letters are treated as different characters. For example, myVariable and myvariable are considered distinct identifiers.
 
-let userAge = 25;
-let userage = 30;
-let UserAge = 35;
-let USERAGE = 40;
-// These are FOUR DIFFERENT variables!
-console.log(userAge); // 25
-console.log(userage); // 30
-console.log(UserAge); // 35
-console.log(USERAGE); // 40
-//Be consistent with your casing to avoid confusion. If you name a variable userName , don't refer to it later as username or UserName .
+// let userAge = 25;
+// let userage = 30;
+// let UserAge = 35;
+// let USERAGE = 40;
+// // These are FOUR DIFFERENT variables!
+// console.log(userAge); // 25
+// console.log(userage); // 30
+// console.log(UserAge); // 35
+// console.log(USERAGE); // 40
+// //Be consistent with your casing to avoid confusion. If you name a variable userName , don't refer to it later as username or UserName .
 
-//4. Reserved words (keywords) in JavaScript cannot be used as identifiers. These reserved words have special meanings in the language and are used for specific purposes.
-//Common reserved words include:
-// let , const , var (variable declarations)
-// if , else , while , for (control structures)
-// function , return (function-related)
-// true , false , null , undefined (special values)
-// class , extends , import , export (advanced features)
+// //4. Reserved words (keywords) in JavaScript cannot be used as identifiers. These reserved words have special meanings in the language and are used for specific purposes.
+// //Common reserved words include:
+// // let , const , var (variable declarations)
+// // if , else , while , for (control structures)
+// // function , return (function-related)
+// // true , false , null , undefined (special values)
+// // class , extends , import , export (advanced features)
 
-// Invalid - using reserved words
-let let = 10; //  Error
-let if = 20; //  Error
-let function = 30; // Error
+// // Invalid - using reserved words
+// let let = 10; //  Error
+// let if = 20; //  Error
+// let function = 30; // Error
 
-let letVariable = 10; // Valid identifier (not a reserved word)
-let ifCondition = 20; // Valid identifier (not a reserved word)
-let functionName = 30; // Valid identifier (not a reserved word)
+// let letVariable = 10; // Valid identifier (not a reserved word)
+// let ifCondition = 20; // Valid identifier (not a reserved word)
+// let functionName = 30; // Valid identifier (not a reserved word)
 
-//5. Identifiers should not contain spaces or special characters (except for underscores and dollar signs). They should be descriptive and meaningful to enhance code readability.
+// //5. Identifiers should not contain spaces or special characters (except for underscores and dollar signs). They should be descriptive and meaningful to enhance code readability.
 
-let user name = "John"; // Invalid identifier (contains a space)
-let 1age = 25; // Invalid identifier (starts with a number)
-let total-amount = 100; // Invalid identifier (contains a hyphen)
-let myVariable = "Hello"; // Valid identifier ( Uses camelCase and starts with a letter)
-let _myVariable = "Hello"; // Valid identifier (starts with an underscore)
-let SCORE = 90; // Valid identifier (all uppercase letters [PASCAL_CASE] and starts with a letter)
+// let user name = "John"; // Invalid identifier (contains a space)
+// let 1age = 25; // Invalid identifier (starts with a number)
+// let total-amount = 100; // Invalid identifier (contains a hyphen)
+// let myVariable = "Hello"; // Valid identifier ( Uses camelCase and starts with a letter)
+// let _myVariable = "Hello"; // Valid identifier (starts with an underscore)
+// let SCORE = 90; // Valid identifier (all uppercase letters [PASCAL_CASE] and starts with a letter)
 
-//No other special characters are allowed. Characters like @ , # , % , & , - , + , etc., will cause errors.
+// //No other special characters are allowed. Characters like @ , # , % , & , - , + , etc., will cause errors.
 
-let userName = "John"; // Valid identifier
-let _age = 25; // Valid identifier
-let $salary = 50000; // Valid identifier
-let total_AMOUNT = 100; // Valid identifier
+// let userName = "John"; // Valid identifier
+// let _age = 25; // Valid identifier
+// let $salary = 50000; // Valid identifier
+// let total_AMOUNT = 100; // Valid identifier
 
-console.log(userName); // Output: John
-console.log(_age); // Output: 25
-console.log($salary); // Output: 50000
-console.log(total_AMOUNT); // Output: 100
+// console.log(userName); // Output: John
+// console.log(_age); // Output: 25
+// console.log($salary); // Output: 50000
+// console.log(total_AMOUNT); // Output: 100
 
-//Common mistakes to avoid :
-//1 Hyphens vs Underscores: Hyphens (-) are not allowed in identifiers, while underscores (_) are valid. Use underscores for multi-word identifiers instead of hyphens.
+// //Common mistakes to avoid :
+// //1 Hyphens vs Underscores: Hyphens (-) are not allowed in identifiers, while underscores (_) are valid. Use underscores for multi-word identifiers instead of hyphens.
 
-let user-name = "John"; // Invalid identifier (contains a hyphen)
-let user_name = "John"; // Valid identifier (uses underscore)
+// let user-name = "John"; // Invalid identifier (contains a hyphen)
+// let user_name = "John"; // Valid identifier (uses underscore)
 
-//2. Starting with Numbers: Identifiers cannot start with a number. Always begin with a letter, underscore, or dollar sign.
+// //2. Starting with Numbers: Identifiers cannot start with a number. Always begin with a letter, underscore, or dollar sign.
 
-let 1stPlace = "Alice"; // Invalid identifier (starts with a number)
-let 99balloons = 99; // Invalid identifier (starts with a number)
-let place1st = "Alice"; // Valid identifier (starts with a letter)
-let firstPlace = "Alice"; // Valid identifier (starts with a letter)
+// let 1stPlace = "Alice"; // Invalid identifier (starts with a number)
+// let 99balloons = 99; // Invalid identifier (starts with a number)
+// let place1st = "Alice"; // Valid identifier (starts with a letter)
+// let firstPlace = "Alice"; // Valid identifier (starts with a letter)
 
-//3. Special Characters: Avoid using special characters (except for underscores and dollar signs) in identifiers. Stick to letters, digits, underscores, and dollar signs.
+// //3. Special Characters: Avoid using special characters (except for underscores and dollar signs) in identifiers. Stick to letters, digits, underscores, and dollar signs.
 
-let user@name = "John"; // Invalid identifier (contains a special character)
-let user#age = 25; // Invalid identifier (contains a special character)
-let user$name = "John"; // Valid identifier (uses dollar sign) //output: John
-let user_name = "John"; // Valid identifier (uses underscore)
-// Remember: Only _ and $ are allowed as special characters
+// let user@name = "John"; // Invalid identifier (contains a special character)
+// let user#age = 25; // Invalid identifier (contains a special character)
+// let user$name = "John"; // Valid identifier (uses dollar sign) //output: John
+// let user_name = "John"; // Valid identifier (uses underscore)
+// // Remember: Only _ and $ are allowed as special characters
 
-//identifier rules
+// //identifier rules
 
-// An identifier is a unique name assigned to variables, functions, or objects in JavaScript. Understanding the rules for valid identifiers is crucial for writing error-free code.Think of identifiers as labels or names you give to different parts of your code. Just like how you have a name, every variable, function, or object in your code needs a unique identifier.
+// // An identifier is a unique name assigned to variables, functions, or objects in JavaScript. Understanding the rules for valid identifiers is crucial for writing error-free code.Think of identifiers as labels or names you give to different parts of your code. Just like how you have a name, every variable, function, or object in your code needs a unique identifier.
 
-//five essential rules
+// //five essential rules
 
-//1. characters allowed
-//letters , digits, underscores , dollar sign
-//valid examples //NO SPACES
-let userName123;
-let _privateVariable;
-let $specialValue
-let total_AMOUNT;
-// Valid
-let age; // ✓ Starts with letter
-let _private; // ✓ Starts with underscore
-let $price; // ✓ Starts with dollar sign
-
-// No Spaces
-
-// Invalid
-// let 123name; // ❌ Cannot start with digit
-// let 9lives; // ❌ Cannot start with digit
-// let user name; // ❌ Error
-// let total cost; // ❌ Error
-// Valid alternatives
-let userName1; // ✓ Use camelCase
-let user_name; // ✓ Use underscores
-let totalCost; // ✓ Use camelCase
-
-//CASE Sensitivity
-//JavaScript is case-sensitive, meaning it treats uppercase and lowercase letters as completely different.
-
-let userAge = 25;
-let userage =30;
-let UserAge = 35;
-let USERAGE = 40;
-// These are FOUR DIFFERENT variables!
-console.log(userAge); // 25
-console.log(userage); // 30
-console.log(UserAge); // 35
-console.log(USERAGE); // 40
-
-// Reserved Words
-
-// You cannot use JavaScript keywords or reserved words as identifiers. These words have special meanings in JavaScript.
-
-// Common reserved words include:
-// let , const , var (variable declarations)
-// if , else , while , for (control structures)
-// function , return (function-related)
-// true , false , null , undefined (special values)
-// class , extends , import , export (advanced features)
-
-// Invalid - using reserved words
-// let let = 10; // ❌ Error
-// let if = 20; // ❌ Error
-// let function = 30; // ❌ Error
-// Valid alternatives
-let letVariable = 10; // ✓
-let ifCondition = 20; // ✓
-let functionName = 30; // ✓
-
-//Hyphens vs Underscores
-
-// // Invalid
-// let user--name = "Alice"; // ❌ JavaScript thinks: user minus name
+// //1. characters allowed
+// //letters , digits, underscores , dollar sign
+// //valid examples //NO SPACES
+// let userName123;
+// let _privateVariable;
+// let $specialValue
+// let total_AMOUNT;
 // // Valid
-// let user_name = "Alice"; // ✓ Underscore is allowed
-// let userName = "Alice"; // ✓ CamelCase (preferred)
+// let age; // ✓ Starts with letter
+// let _private; // ✓ Starts with underscore
+// let $price; // ✓ Starts with dollar sign
 
-// //Starting with Numbers
+// // No Spaces
 
 // // Invalid
-// let 1stPlace = "Gold"; // ❌ Cannot start with digit
-// let 99balloons = 99; // ❌ Cannot start with digit
-// Valid
-let firstPlace = "Gold"; // ✓ Spell out the number
-let place1st = "Gold"; // ✓ Number at end is fine
-let balloons99 = 99; // ✓ Number at end is fine
+// // let 123name; // ❌ Cannot start with digit
+// // let 9lives; // ❌ Cannot start with digit
+// // let user name; // ❌ Error
+// // let total cost; // ❌ Error
+// // Valid alternatives
+// let userName1; // ✓ Use camelCase
+// let user_name; // ✓ Use underscores
+// let totalCost; // ✓ Use camelCase
 
-//Special Characters
+// //CASE Sensitivity
+// //JavaScript is case-sensitive, meaning it treats uppercase and lowercase letters as completely different.
 
-// Invalid
-// let my#variable = 10; // ❌ # is not allowed
-// Remember: Only _ and $ are allowed as special characters
-let my_variable = 10; // ✓
-let my$variable = 10; // ✓
+// let userAge = 25;
+// let userage =30;
+// let UserAge = 35;
+// let USERAGE = 40;
+// // These are FOUR DIFFERENT variables!
+// console.log(userAge); // 25
+// console.log(userage); // 30
+// console.log(UserAge); // 35
+// console.log(USERAGE); // 40
 
-//Naming Conventions
-// While JavaScript allows many valid identifier patterns, following naming conventions makes your code more readable and maintainable. These conventions are not enforced by JavaScript, but they are widely adopted by the programming community.
+// // Reserved Words
 
-// 1. camelCase (Recommended ⭐ )
+// // You cannot use JavaScript keywords or reserved words as identifiers. These words have special meanings in JavaScript.
 
-// Rule: First word lowercase, subsequent words capitalized.
+// // Common reserved words include:
+// // let , const , var (variable declarations)
+// // if , else , while , for (control structures)
+// // function , return (function-related)
+// // true , false , null , undefined (special values)
+// // class , extends , import , export (advanced features)
 
-// Used for: Variables, functions, and method names
+// // Invalid - using reserved words
+// // let let = 10; // ❌ Error
+// // let if = 20; // ❌ Error
+// // let function = 30; // ❌ Error
+// // Valid alternatives
+// let letVariable = 10; // ✓
+// let ifCondition = 20; // ✓
+// let functionName = 30; // ✓
 
-let userName = "Alice";
+// //Hyphens vs Underscores
+
+// // // Invalid
+// // let user--name = "Alice"; // ❌ JavaScript thinks: user minus name
+// // // Valid
+// // let user_name = "Alice"; // ✓ Underscore is allowed
+// // let userName = "Alice"; // ✓ CamelCase (preferred)
+
+// // //Starting with Numbers
+
+// // // Invalid
+// // let 1stPlace = "Gold"; // ❌ Cannot start with digit
+// // let 99balloons = 99; // ❌ Cannot start with digit
+// // Valid
+// let firstPlace = "Gold"; // ✓ Spell out the number
+// let place1st = "Gold"; // ✓ Number at end is fine
+// let balloons99 = 99; // ✓ Number at end is fine
+
+// //Special Characters
+
+// // Invalid
+// // let my#variable = 10; // ❌ # is not allowed
+// // Remember: Only _ and $ are allowed as special characters
+// let my_variable = 10; // ✓
+// let my$variable = 10; // ✓
+
+// //Naming Conventions
+// // While JavaScript allows many valid identifier patterns, following naming conventions makes your code more readable and maintainable. These conventions are not enforced by JavaScript, but they are widely adopted by the programming community.
+
+// // 1. camelCase (Recommended ⭐ )
+
+// // Rule: First word lowercase, subsequent words capitalized.
+
+// // Used for: Variables, functions, and method names
+
+// let userName = "Alice";
 let totalPrice = 99.99;
 let isLoggedIn = true;
 let calculateTotalCost = function() { };

@@ -140,12 +140,25 @@ const fahrenheit = ( celsius * 9/5)+32;
 console.log(`25C is equal to ${fahrenheit}F`);
 
 //PROBLEM 8 : circle calculations
-const circle = 7;
-const circumference = 2* Math.PI * circle
-const area = Math.PI * circle**2
-console.log(area)//o/p : 153.9...
-let i =0
-while(i<3){
-    i++
-}console.log(i)//3
+const radius = 7;
+const circumference = 2 * Math.PI * radius;
+const area = Math.PI * radius ** 2;
+console.log(`Circumference: ${circumference.toFixed(2)}`);
+console.log(`Area: ${area.toFixed(2)}`);
+// let i =0
+// while(i<3){
+//     i++
+// }console.log(i)//3
 
+// Problem 9: Shopping Bill Calculator (5 points)
+// You bought:
+// 3 notebooks at ₹45 each
+// 2 pens at ₹15 each
+// 1 backpack at ₹850
+
+// Calculate:
+// a) Subtotal (total before discount)
+// b) Discount amount (10% off on subtotal)
+// c) Final total (after discount)
+
+let sum1 = 
