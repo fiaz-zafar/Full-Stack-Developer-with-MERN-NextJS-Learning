@@ -1,0 +1,21 @@
+{
+  "name": "react-learning",
+  "version": "1.0.0",
+  "description": "This is my public record / proof of my skills related to full stack developer with mern & nextjs",
+  "homepage": "https://github.com/fiaz-zafar/Full-Stack-Developer-with-MERN-NextJS-Learning#readme",
+  "bugs": {
+    "url": "https://github.com/fiaz-zafar/Full-Stack-Developer-with-MERN-NextJS-Learning/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fiaz-zafar/Full-Stack-Developer-with-MERN-NextJS-Learning.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": []
+}

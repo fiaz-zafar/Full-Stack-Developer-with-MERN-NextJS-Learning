@@ -237,7 +237,7 @@ let lastName="toe";
 let fullname = firstName + lastName ;
 console.log(fullname)//tonytoe
 let age2=23;
-let msg= "i am " + age + "years old"; 
+let msg= "i am " + age2 + "years old"; 
 console.log(msg);//i am 25years old
 
 //NaN (not a number)
@@ -536,7 +536,7 @@ isStudent=false
 let score=null;
 let scene;
 let username=firstname + " " + lastname;
-let result8=num1 + num2;
+let result8= num0 + num2;
 let distance8 = 15.15
 let temprature= "10c"
 console.log(distance8)
@@ -553,7 +553,7 @@ console.log(typeof score)
 console.log(typeof scene);
 console.log(typeof result);
 console.log(typeof isStudent);
-console.log(typeof num1);
+console.log(typeof num0);
 console.log(typeof firstname);
 console.log(typeof temprature);
 console.log(typeof distance);
