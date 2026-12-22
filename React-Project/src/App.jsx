@@ -1,122 +1,214 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
+// import { useState } from 'react'
+// import heroImg from './assets/hero.png'
+// import reactLogo from './assets/react.svg'
+// import viteLogo from './assets/vite.svg'
+import React from 'react'
+import ReactDOM from 'react-dom/client'
 import './App.css'
+// // props is simply an object {}. { key: true }
+// props {} => {resName: "Shah Ghouse", resLocation: "ShahAliBanda", resRating: 4}
+//  props = {
+//             resDetails: {
+//                         resName: "Paradise",
+//                         cuisine: ["Biryani", "Chinese", "Mughlai", "Tandoor"],
+//                         avgRating: 4.2,
+//                         delieveryTime: 38,
+//                         costForTwo: 300,
+//                         imgId: "ggbuknqzqc4qoqfnl2cr"
+//                       },
+//             key: "1"
+//           }
 
-function App() {
-  const [count, setCount] = useState(0)
-
+ const Header= () =>{
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+  <div className='header'>
+    <div className='logo-container'>
+      <img className='header-logo'
+      src="https://i.pinimg.com/1200x/da/03/8e/da038e2a64c889e524c44348acbc99f0.jpg" />
+    </div>
+    <div className = "search-bar">
+      <input type="text" placeholder='Search for restaurants,cuisines..'/>
+    </div>
+    <div className='nav-items'>
+      <ul>
+      <li>Home</li>
+      <li>About Us</li>
+      <li>Contact Us</li>
+      <li>Cart</li>
+      </ul>
+    </div>
+  </div>
+  )
+ };
+ // props is simply an object {}. { key: true }
+// props {} => {resName: "Shah Ghouse", resLocation: "ShahAliBanda",resRating: 4}
 
-      <div className="ticks"></div>
+// const RestaurantCard = ()=>{
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+  // const RestaurantCard = (props) =>{
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
+    // const RestaurantCard = ({resName, resLocation , resRating})=>{
+
+      const RestaurantCard = ({resDetails})=>{
+    // console.log(props.resName);//o/p : Fish Salmon, App.jsx:47 : Fish Shop
+     const { resName , cuisine , avgRating, delieveryTime, costForTwo, imgId }= resDetails;
+    return (
+    <div className='res-card'>
+      <img className='res-logo'
+      src = {"https://i.pinimg.com/736x/" + imgId}/>
+      {/*  89/bd/de/89bdde488ceddff66b01376dd296ba0e.jpg" />https://i.pinimg.com/736x/4c/04/47/4c04474fa6b14368960ac48eb13141ea.jpg */}
+      <h3 className='res-title'>{resName}</h3>
+      <h4 className='res-cuisines'>{cuisine}</h4>
+      {/* <h4 className='res-cuisines'>roast fish, boneless fish , fish wrap</h4> */}
+      <h4 className='res-rating'>{avgRating}</h4>
+      <h4 className='res-delivery'>{delieveryTime } {costForTwo}</h4>
+      {/* <h4 className='res-location'>{resLocation}</h4> */}
+      {/* <h4 className='res-location'>{props.resLocation}</h4> */}
+      {/* <h4 className='res-location'>mandi</h4> */}
+    </div>
   )
 }
+// let resObj1 = {
+//   resName : "Paradise",
+//   cuisine : ["biryani","chinese","mughals","tandoor"],
+//   avgRating: 4.2,
+//   delieveryTime: 38,
+//   costForTwo:300,
+//   imgId:"89/bd/de/89bdde488ceddff66b01376dd296ba0e.jpg"
+// }
+// const resObj2={
+//   resName : "FISH SALMON",
+//   cuisine : ["North Indian", "Chinese", "Continental"],
+//   avgRating : 4.1,
+//   delieveryTime : 38,
+//   costForTwo: 300,
+//   imgId :"5b/f1/e4/5bf1e4b50241c8fc03b262a96b2e3146.jpg"
+// }
+// const resObj3 = {
+//   resName: "Hotel Shadab",
+//   cuisine: ["Biryani", "Chinese"],
+//   avgRating: 4.2,
+//   delieveryTime: 40,
+//   costForTwo: 350,
+//   imgId:
+//     "4c/04/47/4c04474fa6b14368960ac48eb13141ea.jpg",
+// };
 
-export default App
+// const resObj4 = {
+//   id: "40377",
+//   resName: "Lucky Restaurant",
+//   cuisine: ["Biryani", "Tandoor"],
+//   avgRating: 4.3,
+//   delieveryTime: 36,
+//   costForTwo: "₹300",
+//   imgId: "35/f4/52/35f452b6ea030766d1ab114cc0b12a27.jpg",
+//   location: "Santosh Nagar",
+// };
+
+//we can also use map function to render the restaurant cards dynamically
+//we can create an array of restaurant objects and then use map to render the RestaurantCard component for each object in the array.
+const restaurantArr = [
+{ //we are giving ID/ key because , when react want to chnage he can find it immediately and also to destinguse between same name retaurants
+  id:"40377",
+  resName : "Paradise",
+  cuisine : ["biryani","chinese","mughals","tandoor"],
+  avgRating: 4.2,
+  delieveryTime: 38,
+  costForTwo:300,
+  imgId:"89/bd/de/89bdde488ceddff66b01376dd296ba0e.jpg"
+},
+{
+    id: "797153",
+    resName: "Domino's Pizza",
+    cuisine: ["Pizzas", "Italian", "Pastas", "Desserts"],
+    avgRating: 4.5,
+    delieveryTime: 30,
+    costForTwo: "₹400 for two",
+    imgId:
+      "RX_THUMBNAIL/IMAGES/VENDOR/2025/11/11/c78af160-0e43-47b9-8c48-99818e5e30ac_797153.JPG",
+    location: "Charminar",
+  },
+{
+  id: "79706",
+  resName : "FISH SALMON",
+  cuisine : ["North Indian", "Chinese", "Continental"],
+  avgRating : 4.1,
+  delieveryTime : 38,
+  costForTwo: 300,
+  imgId :"5b/f1/e4/5bf1e4b50241c8fc03b262a96b2e3146.jpg"
+},
+{
+  id:"150646",
+  resName: "Hotel Shadab",
+  cuisine: ["Biryani", "Chinese"],
+  avgRating: 4.2,
+  delieveryTime: 40,
+  costForTwo: 350,
+  imgId:"4c/04/47/4c04474fa6b14368960ac48eb13141ea.jpg",
+
+},
+{
+  id:"481967",
+  resName: "Lucky Restaurant",
+  cuisine: ["Biryani", "Tandoor"],
+  avgRating: 4.3,
+  delieveryTime: 36,
+  costForTwo: "₹300",
+  imgId: "35/f4/52/35f452b6ea030766d1ab114cc0b12a27.jpg",
+  location: "Santosh Nagar",
+},
+ {
+    id: "341437",
+    resName: "Onesta",
+    cuisine: ["Italian", "Desserts", "Pizzas", "American", "Snacks"],
+    avgRating: 3.6,
+    delieveryTime: 49,
+    costForTwo: "₹200 for two",
+    imgId:
+      "RX_THUMBNAIL/IMAGES/VENDOR/2025/12/19/c27d82ae-10e4-42df-8f2b-fa4a78f1b4a0_341437.JPG",
+    location: "Banjara Hills",
+  },
+];
+
+
+
+ const Body = () =>{
+  return (
+    <div>
+        <div className='res-container'>
+          {/* <RestaurantCard resName = "Fish Salmon" resLocation ="mandi" resRating={2 + 2}/>
+          <RestaurantCard resName= "Fish Shop" resLocation = "katta"/> */}
+          {/* <RestaurantCard resDetails={resObj1}/>
+          <RestaurantCard resDetails={resObj2}/>
+          <RestaurantCard resDetails={resObj3}/>
+          <RestaurantCard resDetails={resObj4}/> */}
+
+{/* we create a machine for the machine to work for us and we give the machine the array of restaurant objects and it will give us the restaurant cards for each object in the array. */}
+          {
+            restaurantArr.map((resObj) => {
+              return <RestaurantCard key={resObj.id} resDetails={resObj} />
+            })
+          }
+
+          </div>   
+    </div>
+  )
+ }
+ const Footer = ()=>{
+  return (
+    <div className='footer'>
+      <h4>2026 Restaurant app. All rights reserved</h4>
+    </div>
+  )
+ }
+ const Applayout = () =>{
+  return <div>
+    <Header />
+    <Body />
+    <Footer />
+  </div>
+ }
+//  const web = ReactDOM.createRoot(document.querySelector("#app"))
+//  web.render(<Applayout/>)
+ReactDOM.createRoot(document.querySelector("#web")).render(<Applayout/>)
+//shorthand
