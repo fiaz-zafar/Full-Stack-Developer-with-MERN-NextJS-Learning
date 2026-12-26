@@ -5,7 +5,7 @@
 
 .header {
   /* rgb(red green blue / alpha) is invalid CSS. You need actual color values. */
- background-color: rgb(212, 226, 227);
+ background-color: rgb(104, 62, 62);
  height : 5 rem;
  margin : 20px 40px;
  /* top bottom , right left */
@@ -17,39 +17,78 @@ justify-content: space-between;
 align-items: center;
 }
 .logo-container{
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .header-logo{
-  width: 100px;
+  width: 150px;
   border-radius: 100px;
-  height: 100px;
+  height: 150px;
 }
 
 .search-bar{
-  width: 50%;
+  width: 500%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 .search-bar input {
-  background-color:rgb(152, 177, 224);
+  background-color:rgb(245, 239, 240);
   padding: 8px 22px;
   border : 1px solid #ffffff;
-  border-radius : 40px;
+  border-radius : 20px;
   outline : none;
   font-size : 1rem;
-  width : 100%;
+  width : 90%;
   height : 40%;
 }
+
+.search-bar:hover{
+  transform: scale(0.95);
+  transition: transform 0.1s ease-in-out;
+}
+
 .nav-items > ul{
  display: flex;
- gap: 40px;
+ justify-content: space-between;
+ gap: 20px;
 }
 .nav-items >ul >li {
   list-style-type: none;
-  background-color: rgb(152, 177, 224);
+  background-color: rgb(237, 239, 241);
   padding: 8px 15px;
   margin : 8px;
   font-weight: bold;
   border : 1px solid #ffffff;
-  border-radius: 40px
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.nav-items >ul :hover{
+  transform: scale(0.95);
+  transition: transform 0.1s ease-in-out;
+}
+
+
+button {
+  background-color: rgb(214, 107, 25);
+  margin : 10px 40px;
+  padding : 10px;
+  font-weight : bold;
+  font-size : 1rem;
+  font-style : italic;
+  border : 1px solid #ffffff;
+  border-radius: 40px;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  color: #f5f915;
+}
+
+button:hover{
+  transform: scale(0.95);
+  transition: transform 0.1s ease-in-out;
 }
 
 .res-container {
